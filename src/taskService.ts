@@ -15,7 +15,7 @@ export function createTask(title: string, description: string, dueAt: string) : 
     }
 
     if (!dueAt.trim()) {
-        throw new Error("Missing due date.");
+        throw new Error("Missing task due date.");
     } else if (Number.isNaN(Date.parse(dueAt))) {
         throw new Error("Invalid due date format.");
     }
